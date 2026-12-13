@@ -1,0 +1,6 @@
+# URLs limpos no domínio de produção. Não redirecionar erros para a home.
+/index.html    /    301
+/equipa.html    /equipa    301
+/testemunhos.html    /testemunhos    301
+/avaliacao.html    /avaliacao    301
+/simulador-imt.html    /simulador-imt    301

@@ -22,7 +22,7 @@ Every push to `main` redeploys the site.
 | `/avaliacao` | `avaliacao.html` |
 | `/simulador-imt` | `simulador-imt.html` |
 
-Cloudflare Pages serves `equipa.html` at `/equipa` automatically. `404.html` redirects unknown URLs to the home page.
+Cloudflare Pages serves `equipa.html` at `/equipa` automatically. `_redirects` sends `*.html` to the clean URL. `404.html` is a real not-found page (HTTP 404 on Cloudflare Pages) and does not redirect to the home page. `sitemap.xml` is referenced from `robots.txt`.
 
 ## Local preview
 
