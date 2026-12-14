@@ -42,3 +42,7 @@ O site público é HTML estático hidratado por um bundle React já compilado, s
 - Não há schema `Review` nem `AggregateRating`.
 
 O simulador, o formulário de WhatsApp e os vídeos continuam no bundle que já os fazia funcionar.
+
+## Segunda passagem
+
+A home segue esta ordem: hero com o selo do Google, números, método em passos, serviços (avaliação e IMT), três avaliações grandes com nome e estrelas, casos, vídeos, zonas, perguntas e o pedido de avaliação. Em `/testemunhos` o bloco de números saiu; a página abre nas avaliações, em grelha. Os títulos não partem palavras (`hyphens: manual` e hífen inseparável em «vê-se»). Texto normal fica em verde escuro sobre bege ou branco, ou em bege sobre verde escuro, sempre acima de 4,5:1. O verde claro não é cor de texto. O ficheiro do logótipo Keller Williams não foi alterado.

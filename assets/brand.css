@@ -1,4 +1,6 @@
-/* Manual de normas: #1C3C36, #80A078, #EFECD5. Open Sans no lugar da Altivo. */
+/* Manual de normas: #1C3C36, #80A078, #EFECD5. Open Sans no lugar da Altivo.
+   Texto normal: verde escuro sobre bege ou branco, ou bege sobre verde escuro.
+   O verde claro não entra em texto: fica abaixo de 4.5:1. */
 @font-face {
   font-family: "Open Sans";
   font-style: normal;
@@ -11,7 +13,7 @@
 .mint-site {
   --forest: #1c3c36;
   --deep: #1c3c36;
-  --green: #80a078;
+  --green: #1c3c36;
   --sage-light: #efecd5;
   --mint: #efecd5;
   --mint-strong: #e4e0c6;
@@ -30,14 +32,14 @@
   --bg: #1c3c36;
   --ink: #efecd5;
   --body: #efecd5;
-  --muted: #efecd5c7;
+  --muted: #d5d1b4;
   --line: #efecd538;
   --card: #244840;
   --panel: #244840;
   --accent: #efecd5;
   --accent-text: #efecd5;
   --on-accent: #1c3c36;
-  --highlight: #80a078;
+  --highlight: #efecd5;
   --highlight-ink: #1c3c36;
 }
 
@@ -46,14 +48,16 @@
   --bg: #efecd5;
   --ink: #1c3c36;
   --body: #1c3c36;
-  --muted: #1c3c36b8;
+  --muted: #3d5c54;
   --line: #1c3c3626;
   --card: #fff;
-  --panel: #f7f6ee;
+  --panel: #fff;
   --tint: #efecd5;
   --accent: #1c3c36;
   --accent-text: #1c3c36;
   --on-accent: #efecd5;
+  --highlight: #efecd5;
+  --highlight-ink: #1c3c36;
 }
 
 .mint-band.mint-light,
@@ -74,17 +78,42 @@
   color: #1c3c36;
 }
 
+.mint-site .mint-header a:not(.mint-button),
+.mint-site .mint-nav a:not(.mint-button) {
+  color: #1c3c36;
+}
+
+.mint-site .lp-agent-portrait figcaption {
+  background: #fff;
+  color: #1c3c36;
+}
+
+.mint-site .lp-agent-portrait figcaption span {
+  color: #3d5c54;
+  opacity: 1;
+}
+
 .mint-site :where(h1, h2, h3) {
   font-family: "Open Sans", sans-serif;
   color: var(--ink);
+  hyphens: manual;
+  -webkit-hyphens: manual;
+  text-wrap: balance;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 .mint-site .mint-section {
-  padding-block: 72px;
+  padding-block: 80px;
 }
 
-.mint-site .mint-hero {
-  padding-block: 40px 48px;
+.mint-site .mint-heading:not(.mint-split) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 40rem;
+  margin-bottom: 32px;
 }
 
 .mint-site .mint-eyebrow,
@@ -95,8 +124,31 @@
   letter-spacing: 0.08em;
 }
 
+.mint-site .mint-dark .mint-eyebrow,
+.mint-site .mint-dark .mint-mono {
+  color: #d5d1b4;
+}
+
+.mint-site .mint-light .mint-eyebrow,
+.mint-site .mint-light .mint-mono,
+.mint-site .mint-board .mint-mono,
+.mint-site .mint-review .mint-mono,
+.mint-site .mint-case .mint-mono,
+.mint-site .mint-tool .mint-mono {
+  color: #3d5c54;
+}
+
 .mint-site .mint-square {
   background: #80a078;
+}
+
+.mint-site .mint-arrow,
+.mint-site .mint-tool .mint-diagram .mint-arrow {
+  color: currentColor;
+}
+
+.mint-site .mint-hero {
+  padding-block: 36px 40px;
 }
 
 .mint-site .mint-button-primary,
@@ -127,7 +179,7 @@
 }
 
 .mint-site .mint-trust {
-  margin: 18px 0 0;
+  margin: 16px 0 0;
   font-weight: 600;
 }
 
@@ -137,33 +189,205 @@
   border-bottom: 2px solid #80a078;
 }
 
+/* Cartão branco: o texto tem de ser escuro, mesmo quando o cartão está num fundo verde. */
+.mint-site .mint-board {
+  background: #fff;
+  color: #1c3c36;
+}
+
+.mint-site .mint-board h2,
+.mint-site .mint-board p,
+.mint-site .mint-board a,
+.mint-site .mint-board dt,
+.mint-site .mint-board dd,
+.mint-site .mint-board .mint-text-link {
+  color: #1c3c36;
+}
+
+.mint-site .mint-metric {
+  background: #fff;
+  color: #1c3c36;
+  border: 1px solid #1c3c3626;
+  border-radius: 16px;
+}
+
+.mint-site .mint-metric-accent {
+  background: #efecd5;
+  border-top: 3px solid #80a078;
+}
+
+.mint-site .mint-metric dt,
+.mint-site .mint-metric dd,
+.mint-site .mint-metric-accent dt,
+.mint-site .mint-metric-accent dd {
+  color: #1c3c36;
+}
+
+.mint-site .mint-metric dt {
+  color: #3d5c54;
+}
+
 .mint-site .mint-review,
 .mint-site .mint-case,
 .mint-site .mint-tool,
-.mint-site .mint-zones a {
+.mint-site .mint-reasons li,
+.mint-site .mint-zones a,
+.mint-site .mint-related-card {
   background: #fff;
+  color: #1c3c36;
   border: 1px solid #1c3c3626;
-  border-radius: 14px;
+  border-radius: 16px;
 }
 
-.mint-site .mint-dark .mint-zones a {
-  background: transparent;
+.mint-site .mint-tool.mint-dark {
+  background: #1c3c36;
   color: #efecd5;
   border-color: #efecd538;
 }
 
-.mint-site .mint-stars {
+.mint-site .mint-tool.mint-dark :is(h3, p, li, a, span, .mint-pill, .mint-mono) {
+  color: #efecd5;
+}
+
+.mint-site .mint-tool:not(.mint-dark) :is(h3, p, li, a, span, .mint-pill, .mint-mono) {
   color: #1c3c36;
 }
 
+.mint-site .mint-closing {
+  background: #efecd5;
+  color: #1c3c36;
+}
+
+.mint-site .mint-closing-copy :is(h2, p, a, .mint-eyebrow) {
+  color: #1c3c36;
+}
+
+.mint-site .mint-timeline h3,
+.mint-site .mint-timeline p,
+.mint-site .mint-step {
+  color: #efecd5;
+}
+
+.mint-site .mint-light .mint-timeline h3,
+.mint-site .mint-light .mint-timeline p,
+.mint-site .mint-light .mint-step,
+.mint-site .mint-reasons li,
+.mint-site .mint-reasons li :is(h3, p, span) {
+  color: #1c3c36;
+}
+
+.mint-site .mint-reasons .mint-card-index,
+.mint-site .mint-calculator .dn-section-heading p {
+  color: #3d5c54;
+}
+
+.mint-site .mint-review p,
+.mint-site .mint-review strong,
+.mint-site .mint-case h3,
+.mint-site .mint-case p,
+.mint-site .mint-case strong,
+.mint-site .mint-tool h3,
+.mint-site .mint-tool p,
+.mint-site .mint-reasons h3,
+.mint-site .mint-reasons p,
+.mint-site .mint-zones a,
+.mint-site .mint-zones a strong,
+.mint-site .mint-related-card h3,
+.mint-site .mint-related-card p,
+.mint-site .mint-related-card a {
+  color: #1c3c36;
+}
+
+.mint-site .mint-zones a span,
+.mint-site .mint-review figcaption span {
+  color: #3d5c54;
+}
+
+.mint-site .mint-stars {
+  color: #1c3c36;
+  letter-spacing: 0.08em;
+}
+
 .mint-site .mint-review-score {
-  color: inherit;
+  color: #1c3c36;
+}
+
+.mint-site .mint-light .mint-review-score,
+.mint-site .mint-band.mint-light .mint-review-score {
+  color: #1c3c36;
+}
+
+.mint-site .mint-reviews {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 0;
+}
+
+.mint-site .mint-review blockquote p {
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.mint-site .mint-reviews-featured {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.mint-site .mint-reviews-featured .mint-review {
+  padding: 28px 26px 24px;
+  border-top: 3px solid #80a078;
+}
+
+.mint-site .mint-reviews-featured .mint-review blockquote p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.mint-site .mint-reviews + .mint-actions {
+  margin-top: 28px;
+}
+
+.mint-site .mint-article h2 {
+  color: #1c3c36;
+  font-size: clamp(28px, 3vw, 36px);
+  margin: 36px 0 12px;
+  hyphens: manual;
+  text-wrap: balance;
+}
+
+.mint-site .mint-article p {
+  color: #1c3c36;
+  max-width: 65ch;
+}
+
+.mint-site .mint-article .mint-mono {
+  color: #3d5c54;
+}
+
+/* O logótipo KW fica como está no ficheiro. O fundo desta faixa é bege para ele se ler. */
+.mint-site .mint-credentials-band {
+  background: #efecd5;
+  color: #1c3c36;
+}
+
+.mint-site .mint-credentials-band .mint-mono,
+.mint-site .mint-credentials-band li,
+.mint-site .mint-credentials-band a {
+  color: #1c3c36;
 }
 
 .mint-footer {
   background-color: #1c3c36;
   background-image: url("/assets/brand-pattern.svg");
   background-size: 88px 88px;
+  color: #efecd5;
+}
+
+.mint-footer a,
+.mint-footer p,
+.mint-footer span {
+  color: #efecd5;
 }
 
 .mint-site :focus-visible {
@@ -175,6 +399,25 @@
   outline-color: #efecd5;
 }
 
+@media (max-width: 900px) {
+  .mint-site .mint-reviews,
+  .mint-site .mint-reviews-featured {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 801px) and (max-width: 900px) {
+  .mint-site .mint-reviews:not(.mint-reviews-featured) {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 901px) {
+  .mint-site .mint-reviews:not(.mint-reviews-featured) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 720px) {
   .mint-site {
     font-size: 16px;
@@ -183,4 +426,41 @@
   .mint-site .mint-section {
     padding-block: 56px;
   }
+
+  .mint-site .mint-hero {
+    padding-top: 12px;
+    padding-bottom: 28px;
+    gap: 20px;
+  }
+
+  .mint-site .mint-hero h1 {
+    font-size: clamp(32px, 8.6vw, 40px);
+  }
+
+  .mint-site .mint-lead {
+    margin-top: 12px;
+    font-size: 16px;
+  }
+
+  .mint-site .mint-trust {
+    margin-top: 12px;
+  }
+}
+
+.mint-site .mint-tool:not(.mint-dark) .mint-diagram strong {
+  background: #1c3c36;
+  color: #efecd5;
+}
+
+.mint-site .mint-tool:not(.mint-dark) .mint-diagram strong .mint-arrow {
+  color: #efecd5;
+}
+
+.mint-site .mint-tool.mint-dark .mint-diagram strong {
+  background: #efecd5;
+  color: #1c3c36;
+}
+
+.mint-site .mint-tool.mint-dark .mint-diagram strong .mint-arrow {
+  color: #1c3c36;
 }
