@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://diogonasser.pt/sitemap.xml
+
+# https://diogonasser.pt/llms.txt
