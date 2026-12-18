@@ -2,7 +2,7 @@
 
 O site publicado mantém o visual que já está em produção: cores, setas, números em serifa, botões e ordem das secções. O manual em `docs/brand/manual-normas.pdf` fica no repositório como referência, não está aplicado ao site. Nesta passagem só mudou o texto, o selo do Google no hero e três avaliações na home, no cartão que o site já usava.
 
-Referência do manual: `docs/brand/manual-normas.pdf` (Manual de Normas Gráficas, Diogo Nasser Real Estate).
+Referência do manual: `docs/brand/manual-normas.pdf` (Manual de Normas Gráficas).
 
 ## O que os bons sites de agentes fazem
 
