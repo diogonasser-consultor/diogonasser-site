@@ -1,0 +1,14 @@
+name: IndexNow
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Esperar pelo deploy
+        run: sleep 180
+      - name: Enviar URLs do sitemap
+        run: bash scripts/indexnow-ping.sh
