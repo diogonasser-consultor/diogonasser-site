@@ -46,3 +46,5 @@
 .dn-yt-playbtn:focus-visible{outline:2px solid #80A078;outline-offset:3px}
 
 .mint-article table{width:100%;border-collapse:collapse;margin-top:16px}.mint-article th,.mint-article td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}.mint-article td:nth-child(2){white-space:nowrap}
+
+.dn-yt-frame.is-short{aspect-ratio:9/16}.dn-yt-frame.is-long{aspect-ratio:16/9}
