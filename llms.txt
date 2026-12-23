@@ -12,6 +12,13 @@
 - [Custos de vender casa](https://diogonasser.pt/custos-vender-casa)
 - [Rentabilidade de arrendamento](https://diogonasser.pt/rentabilidade-arrendamento)
 - [Perguntas](https://diogonasser.pt/perguntas)
+- [Vender o seu imóvel](https://diogonasser.pt/vender): hub para proprietários, situações de venda e processo
+- [Imóvel de herança](https://diogonasser.pt/vender/imovel-de-heranca): habilitação de herdeiros, partilha e venda
+- [Problemas burocráticos](https://diogonasser.pt/vender/problemas-burocraticos): título urbanístico, áreas e registo
+- [Casa para obras](https://diogonasser.pt/vender/casa-para-obras): vender no estado atual, com o preço da remodelação
+- [Venda a investidores](https://diogonasser.pt/vender/venda-a-investidores): compradores a pronto e venda discreta
+- [Venda rápida](https://diogonasser.pt/vender/venda-rapida): proposta a pronto e prazos, sem escritura garantida
+- [Como escolher consultor](https://diogonasser.pt/perguntas/como-escolher-consultor-imobiliario): critérios objetivos, perguntas e sinais de alerta
 - [English](https://diogonasser.pt/en)
 - [Buying in Lisbon](https://diogonasser.pt/en/buy-property-lisbon-foreigners)
 - [Selling as a non-resident](https://diogonasser.pt/en/sell-property-lisbon-non-resident)
