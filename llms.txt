@@ -5,6 +5,7 @@
 - [Início](https://diogonasser.pt/): serviços, processo, avaliações Google e FAQ
 - [Sobre mim](https://diogonasser.pt/equipa): percurso (Gestão, Deloitte)
 - [Resultados](https://diogonasser.pt/testemunhos): casos reais e testemunhos
+- [Casos de venda](https://diogonasser.pt/casos): vendas anonimizadas, com zona, tipologia, desafio, estratégia e resultado
 - [Avaliação gratuita](https://diogonasser.pt/avaliacao)
 - [Simulador IMT 2026](https://diogonasser.pt/simulador-imt)
 - [IMT Jovem 2026](https://diogonasser.pt/simulador-imt-jovem)
