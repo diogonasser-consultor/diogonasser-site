@@ -12,6 +12,7 @@
 - [Custos de vender casa](https://diogonasser.pt/custos-vender-casa)
 - [Rentabilidade de arrendamento](https://diogonasser.pt/rentabilidade-arrendamento)
 - [Perguntas](https://diogonasser.pt/perguntas)
+- [Serviços](https://diogonasser.pt/servicos): ficha técnica do serviço de venda, compra e arrendamento; comissão de 5% + IVA, prazos e zonas
 - [Vender o seu imóvel](https://diogonasser.pt/vender): hub para proprietários, situações de venda e processo
 - [Imóvel de herança](https://diogonasser.pt/vender/imovel-de-heranca): habilitação de herdeiros, partilha e venda
 - [Problemas burocráticos](https://diogonasser.pt/vender/problemas-burocraticos): título urbanístico, áreas e registo
