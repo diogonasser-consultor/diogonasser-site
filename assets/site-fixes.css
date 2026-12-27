@@ -1,0 +1,66 @@
+/* Correções de formatação e navegação, 27/12/2026. Usa apenas as cores, tipos e componentes existentes. */
+
+/* Menu de cima: cabe "Casos de sucesso" entre 1101 px e ~1320 px sem mudar o aspeto dos itens. */
+@media (width>1100px) and (width<=1320px){
+  .mint-nav{gap:16px}
+  .mint-header{gap:18px}
+}
+/* Entre 1101 e 1200 px o menu de cima já não cabe com mais um item: passa a usar o menu (hambúrguer) existente. */
+@media (width>1100px) and (width<=1200px){
+  .mint-nav{display:none}
+  .mint-nav-cta{margin-left:auto}
+  .mint-menu{display:block}
+}
+.mint-nav a,.mint-nav-drop>summary{white-space:nowrap}
+.mint-menu nav a[aria-current=page]{font-weight:600;background:var(--mint,#e6efe6)}
+
+/* Saltar para o conteúdo (teclado e leitores de ecrã). */
+.dn-skip{position:absolute;left:16px;top:-80px;z-index:100;background:var(--white,#fff);color:#132622;padding:12px 18px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid #1C3C36}
+.dn-skip:focus{top:12px}
+
+/* Migalhas: área de toque maior sem mudar o aspeto. */
+.mint-note a{display:inline-flex;align-items:center;min-height:32px;padding-inline:2px}
+@media (pointer:coarse){.mint-note a{min-height:44px}}
+
+/* Listas dentro de artigos: o reset global tirava as marcas e os números. */
+.mint-article ul:not([class]){list-style:disc;padding-left:1.3em;margin-top:14px}
+.mint-article ol:not([class]){list-style:decimal;padding-left:1.5em;margin-top:14px}
+.mint-article ul:not([class])>li::marker,.mint-article ol:not([class])>li::marker{color:var(--accent-text)}
+.mint-article li+li{margin-top:10px}
+.mint-article li>ul,.mint-article li>ol{margin-top:8px}
+
+/* Ligações dentro do texto dos artigos, sublinhadas como antes. */
+/* Páginas de caso: as ligações do texto mantêm o sublinhado que já tinham no estilo próprio destas páginas. */
+body:has(.dn-case-summary) .mint-article a{text-decoration:underline;text-underline-offset:3px}
+
+/* Índice /casos */
+.dn-case-index .mint-article{max-width:72ch}
+.dn-case-list-title{margin-top:48px;font-size:clamp(26px,2.6vw,34px);letter-spacing:-.03em;line-height:1.15}
+.dn-case-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.dn-case-grid a{gap:8px;padding:24px;border-radius:var(--radius-lg,16px);background:var(--card);transition:transform .3s var(--ease),border-color .2s var(--ease);height:100%}
+.dn-case-grid a:hover{transform:translateY(-3px);border-color:var(--accent-text)}
+.dn-case-grid a:focus-visible{outline:2px solid var(--accent-text);outline-offset:3px}
+.dn-case-grid a strong{font-size:20px;line-height:1.25}
+.dn-case-grid a span{font-size:15px}
+.dn-case-grid a .dn-case-more{margin-top:auto;padding-top:10px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+@media (width<=900px){.dn-case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (width<=600px){.dn-case-grid{grid-template-columns:minmax(0,1fr);gap:12px}.dn-case-grid a{padding:20px}}
+
+/* Páginas de caso: resumo em cartão, texto com largura de leitura. */
+.mint-article:has(.dn-case-summary){max-width:76ch}
+.dn-case-summary h2{margin-top:0}
+.dn-case-facts{margin:20px 0 0;border:1px solid var(--line);border-radius:var(--radius-lg,16px);background:var(--card);overflow:hidden}
+.dn-case-facts>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 22px;border-bottom:1px solid var(--line)}
+.dn-case-facts>div:last-child{border-bottom:0}
+.dn-case-facts dt{font:500 12px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.dn-case-facts dd{margin:0;color:var(--ink)}
+@media (width<=600px){
+  .dn-case-facts>div{grid-template-columns:minmax(0,1fr);gap:2px;padding:12px 18px}
+}
+.dn-case-links{align-items:center;gap:16px 28px;margin-top:36px}
+.dn-case-links .mint-button{flex:0 0 auto}
+
+/* Simulador de mais-valias: caixas de seleção herdavam a largura total dos campos. */
+.dn-form label:has(> input[type=checkbox]){display:flex;flex-direction:row;align-items:flex-start;gap:12px;cursor:pointer;padding-block:4px}
+.dn-form label>input[type=checkbox]{flex:0 0 22px;width:22px;min-height:22px;height:22px;margin:1px 0 0;padding:0;accent-color:#1C3C36;cursor:pointer}
+.dn-result-card #mv-out>p{color:#ffffffd9}
